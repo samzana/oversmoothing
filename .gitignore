@@ -1,0 +1,77 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# virtual environments
+venv/
+.env/
+.venv/
+
+# =====================
+# Jupyter (if you ever use it)
+# =====================
+.ipynb_checkpoints/
+
+# =====================
+# IDEs
+# =====================
+.vscode/
+.idea/
+
+# =====================
+# HuggingFace cache (VERY IMPORTANT)
+# =====================
+.cache/
+huggingface/
+HF_HOME/
+
+# large model / dataset cache dirs
+*.cache/
+
+# =====================
+# Outputs from experiments
+# =====================
+outputs/
+logs/
+*.log
+
+# Slurm output files
+slurm-*.out
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Large data (never commit)
+# =====================
+data/
+datasets/
+*.jsonl
+*.parquet
+
+# =====================
+# Misc experiment artifacts
+# =====================
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.tar
+*.zip
+
+# =====================
+# Scratch / cluster files
+# =====================
+/disk/
+/scratch/
